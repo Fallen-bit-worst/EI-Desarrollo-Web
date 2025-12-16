@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOSOTROS - AI PIXEL</title>
+  <link rel="icon" type="image/jpeg" href="favicon.jpeg">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg ap-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <span class="brand-badge">
+        <img src="favicon.jpeg" alt="LOGO AI PIXEL" class="ap-logo">
+        AI PIXEL
+        </span>
+        <span class="d-none d-sm-inline text-uppercase fw-bold">FIGURAS DE ANIME PARA COLECCIÓN</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto text-uppercase">
+          <li class="nav-item"><a class="nav-link" href="index.html">INICIO</a></li>
+          <li class="nav-item"><a class="nav-link active" href="nosotros.html">NOSOTROS</a></li>
+          <li class="nav-item"><a class="nav-link" href="tienda.html">TIENDA</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">CONTACTO</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">BLOG</a></li>
+          <li class="nav-item"><a class="nav-link" href="noticias.html">NOTICIAS</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-4">
+    <header class="ap-surface p-4 mb-4">
+      <h1 class="text-uppercase mb-2">NOSOTROS</h1>
+      <p class="text-uppercase mb-0">Tu coleccion al alcance de tu mano</p>
+    </header>
+
+    <div class="row g-4">
+      <aside class="col-12 col-lg-4">
+        <div class="ap-surface p-3">
+          <h5 class="d-flex align-items-center gap-2 text-uppercase">
+            <i class="bi bi-compass"></i> NAVEGACIÓN
+          </h5>
+
+          <p class="mb-2">
+            <button class="btn btn-primary w-100 text-uppercase" type="button" data-bs-toggle="collapse" data-bs-target="#collapseInfo">
+              LEER MÁS
+            </button>
+          </p>
+
+          <div class="collapse" id="collapseInfo">
+            <div class="alert mb-3 text-uppercase">
+              AI PIXEL ESTA ENFOCADO EN FIGURAS DE ANIME PARA TU COLECCIÓN Y EXHIBICIÓN. AUNQUE TAMBIEN NOS EXPANDIMOS A OTROS GÉNEROS SEGÚN DEMANDA.
+            </div>
+          </div>
+
+          <nav id="navbar-scrollspy" class="nav nav-pills flex-column gap-2 text-uppercase">
+            <a class="nav-link" href="#historia">HISTORIA</a>
+            <a class="nav-link" href="#vision">VISIÓN</a>
+            <a class="nav-link" href="#filosofia">FILOSOFÍA</a>
+          </nav>
+        </div>
+      </aside>
+
+      <section class="col-12 col-lg-8">
+        <div
+          class="ap-surface p-3"
+          style="height: 320px; overflow-y: auto;"
+          data-bs-spy="scroll"
+          data-bs-target="#navbar-scrollspy"
+          data-bs-smooth-scroll="true"
+          tabindex="0"
+        >
+          <h4 id="historia" class="text-uppercase">HISTORIA</h4>
+          <p class="text-uppercase">
+            AI PIXEL NACE COMO UNA TIENDA ORIENTADA A FIGURAS DE ANIME PARA COLECCIÓN, PRIORIZANDO
+            PRESENTACIÓN, ROTACIÓN DE STOCK Y ATENCIÓN POR MENSAJERÍA.
+          </p>
+
+          <div class="ap-divider"></div>
+
+          <h4 id="vision" class="text-uppercase">VISIÓN</h4>
+          <p class="text-uppercase">
+            SER REFERENTE EN FIGURAS DE ANIME PARA COLECCIÓN, CON CATÁLOGO ACTUALIZADO E INFORMACIÓN CLARA.
+          </p>
+
+          <div class="ap-divider"></div>
+
+          <h4 id="filosofia" class="text-uppercase">FILOSOFÍA</h4>
+          <p class="text-uppercase">
+            COMUNICACIÓN DIRECTA: CONFIRMAMOS STOCK, DETALLES Y ENTREGA PARA UNA COMPRA CONFIABLE.
+          </p>
+        </div>
+
+        <div class="mt-4 ap-surface p-4">
+          <h3 class="text-uppercase mb-3">PREGUNTAS FRECUENTES</h3>
+          <div class="accordion" id="faq">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button text-uppercase" type="button" data-bs-toggle="collapse" data-bs-target="#q1">
+                  ¿CÓMO CONFIRMO STOCK DE UNA FIGURA?
+                </button>
+              </h2>
+              <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faq">
+                <div class="accordion-body text-uppercase">
+                  ENVÍA EL NOMBRE DEL PERSONAJE Y SERIE. CONFIRMAMOS DISPONIBILIDAD Y ENTREGA.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed text-uppercase" type="button" data-bs-toggle="collapse" data-bs-target="#q2">
+                  ¿HACEN RESERVAS?
+                </button>
+              </h2>
+              <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faq">
+                <div class="accordion-body text-uppercase">
+                  SÍ, SEGÚN DISPONIBILIDAD. SE COORDINA POR MENSAJERÍA CON PLAZO Y CONDICIONES.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-3 d-flex gap-2 flex-wrap">
+            <a class="btn btn-primary text-uppercase" href="tienda.html">VER TIENDA</a>
+            <a class="btn btn-outline-primary text-uppercase" href="contacto.html">CONTACTAR</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer-dark py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-3">
+      <div>
+        <strong class="text-uppercase">AI PIXEL</strong>
+        <div class="small text-uppercase">FIGURAS DE ANIME PARA COLECCIÓN</div>
+      </div>
+      <div class="d-flex gap-3 fs-5">
+        <a href="https://www.instagram.com/aipixel_0/" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="https://www.facebook.com/profile.php?id=61581892613150" aria-label="YouTube"><i class="bi bi-facebook"></i></a>
+        <a href="https://www.tiktok.com/@aipixel_0" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
